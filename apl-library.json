@@ -1,0 +1,20 @@
+{
+  "name": "ossdata",
+  "package": "ossdata",
+  "version": "1.0.0",
+  "title": "مكتبة ossdata — مكتبة ossdata للغة APL للغة APL",
+  "description": "مكتبة ossdata للغة APL. كلمات عربية للغة APL تلف حزمة ossdata.",
+  "entry": "ossdata_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ossdata"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ossdata"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ossdata"
+}
