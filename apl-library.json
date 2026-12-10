@@ -3,7 +3,7 @@
  "package": "ossdata",
  "version": "1.0.0",
  "title": "مكتبة ossdata للغة APL",
- "description": "مكتبة ossdata للغة APL. كلمات عربية للغة APL تلف حزمة ossdata.",
+ "description": "تنزيل مجموعات بيانات هندسة البرمجيات بأسماء عربية: التخزين المحلي والسحابي.",
  "entry": "ossdata_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
